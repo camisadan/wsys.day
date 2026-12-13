@@ -1,6 +1,6 @@
 // handles loading project cards
 // this is just projects.js but reappropriated for the certsys
-var DEBUG = false;
+const DEBUG = false;
 async function LoadProjects() {
     const response = await fetch("/accos.json");
     const projects = await response.json();
@@ -9,8 +9,8 @@ async function LoadProjects() {
 }
 
 const container = document.getElementById("project-container");
-var right = true; // stupid counter var. if left then right
-async function ConstructCard(title, content, id, imagehref, is_bigboy) {
+let right = true; // stupid counter var. if left then right
+function ConstructCard(title, content, id, imagehref, is_bigboy) {
     if (is_bigboy) {
         container.insertAdjacentHTML("beforeend", `
         <!-- Cert/Acco: ${title} -->
@@ -36,7 +36,7 @@ async function ConstructCard(title, content, id, imagehref, is_bigboy) {
                 <div class="acco-desc font-ornate">${content}</div>
                 <img src="https://placehold.co/400" class="acco-pin"></img>
                 <img src="${imagehref}" class="acco-image">
-                <div class="btn btn-danger acco-btn" href="javascript:ShowPlaybill(${id})"> <i class="bi bi-info-circle"></i></div>
+                <button type="button" class="btn btn-danger acco-btn" onclick="ShowPlaybill('${id}')" aria-label="View ${title} details"><i class="bi bi-info-circle" aria-hidden="true"></i></button>
             </div>
             `)
         } else { // then left
@@ -48,7 +48,7 @@ async function ConstructCard(title, content, id, imagehref, is_bigboy) {
                 <div class="acco-desc font-ornate">${content}</div>
                 <img src="https://placehold.co/400" class="acco-pin"></img>
                 <img src="${imagehref}" class="acco-image">
-                <div class="btn btn-danger acco-btn" href="javascript:ShowPlaybill(${id})">View Info</div>
+                <button type="button" class="btn btn-danger acco-btn" onclick="ShowPlaybill('${id}')">View Info</button>
             </div>
             `)
             right = !right
@@ -78,7 +78,6 @@ LoadProjects().then(projects => {
     ProjectJSONs = projects;
 
     for (const project of projects) {
-        console.log("Adding Project ", project);
         if (project.debug && !DEBUG) {
             continue;
         }
@@ -92,13 +91,6 @@ LoadProjects().then(projects => {
     }
 });
 
-document.querySelectorAll(".project-pane").forEach(pane => {
-    pane.addEventListener("mouseenter", () => {
-        const rotation = Math.random() < 0.5 ? -1 : 1;
-        pane.style.setProperty("--rotation", `${rotation}deg`);
-    });
-});
-
 function ShowPlaybill(projectname) {
 
     for (const p of ProjectJSONs) {
@@ -107,7 +99,6 @@ function ShowPlaybill(projectname) {
             continue;
         }
 
-        console.log(p);
 
         OpenPlaybill(p.innerHTML);
 

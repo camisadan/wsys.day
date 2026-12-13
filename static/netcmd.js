@@ -1217,11 +1217,49 @@ async function DisplayAudio(response, filename, URI) {
     );
 }
 
+let ruffleLoadPromise = null;
+
+function LoadRuffle() {
+    if (window.RufflePlayer?.newest) {
+        return Promise.resolve();
+    }
+
+    if (!ruffleLoadPromise) {
+        ruffleLoadPromise = new Promise((resolve, reject) => {
+            const script = document.createElement("script");
+            script.src = "https://unpkg.com/@ruffle-rs/ruffle";
+            script.async = true;
+
+            script.onload = () => {
+                if (window.RufflePlayer?.newest) {
+                    resolve();
+                    return;
+                }
+
+                script.remove();
+                reject(new Error("Ruffle loaded from the CDN but did not initialise."));
+            };
+
+            script.onerror = () => {
+                script.remove();
+                reject(new Error("Unable to load Ruffle from its CDN."));
+            };
+
+            document.head.appendChild(script);
+        }).catch(error => {
+            ruffleLoadPromise = null;
+            throw error;
+        });
+    }
+
+    return ruffleLoadPromise;
+}
+
 async function DisplayFlash(URI) {
     await PrintTTY("Attempting to execute Shockwave Flash via Ruffle.");
     await PrintTTY("CTRL+B TO EXIT.");
 
-    await import("/static/ruffle/ruffle.js");
+    await LoadRuffle();
 
     if (!window.RufflePlayer) {
         throw new Error("Ruffle failed to initialise.");

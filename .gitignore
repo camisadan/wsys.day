@@ -3,3 +3,13 @@
 netcommands/music
 netcommands/video
 netcommands/advgames
+
+# Local editor and operating-system state
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# Affinity / Dropbox lock files
+**/*~lock~:com.dropbox.ignored

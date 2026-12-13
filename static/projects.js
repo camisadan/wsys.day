@@ -9,7 +9,7 @@ async function LoadProjects() {
 
 const container = document.getElementById("project-container");
 
-async function ConstructCard(title, content, id, imagehref) {
+function ConstructCard(title, content, id, imagehref) {
     container.insertAdjacentHTML("beforeend", `
         <!-- Project: ${title} -->
         <div class="panel project-pane p-0 my-4">
@@ -46,7 +46,6 @@ LoadProjects().then(projects => {
     ProjectJSONs = projects;
 
     for (const project of projects) {
-        console.log("Adding Project ", project);
 
         ConstructCard(
             String(project.title).toUpperCase(),
@@ -74,7 +73,6 @@ function ShowPlaybill(projectname) {
             continue;
         }
 
-        console.log(projectname);
 
         OpenPlaybill(p.innerHTML);
 
