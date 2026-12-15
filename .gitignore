@@ -13,3 +13,7 @@ Desktop.ini
 
 # Affinity / Dropbox lock files
 **/*~lock~:com.dropbox.ignored
+
+# Generated production output and installed dependencies
+/dist/
+/node_modules/
