@@ -4,7 +4,7 @@
 /*anything that modifies base elements*/
 @import url("/static/css/bs5-mods.css");
 /*Anything designed to target bs5 stuff*/
-@import url("/static/css/projects.css");
+@import url("/static/css/portfolio.css");
 /*Project Panes, etc*/
 @import url("/static/css/curtains.css");
 /*dedicated curtain file because of their huge gradient*/

@@ -73,3 +73,60 @@
         url("/static/fonts/EgyptienneZierinitialien.woff") format("woff");
     font-style: normal;
 }
+
+
+@font-face {
+    font-family: "Advercase";
+    src: url("/static/fonts/advercase-regular.woff2") format("woff2"),
+        url("/static/fonts/advercase-regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Advercase";
+    src: url("/static/fonts/advercase-bold.woff2") format("woff2"),
+        url("/static/fonts/advercase-bold.woff") format("woff");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Advercase";
+    src: url("/static/fonts/advercase-italic.woff2") format("woff2"),
+        url("/static/fonts/advercase-italic.woff") format("woff");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Advercase";
+    src: url("/static/fonts/advercase-bold-italic.woff2") format("woff2"),
+        url("/static/fonts/advercase-bold-italic.woff") format("woff");
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+.font-advercase {
+    font-family: "Advercase", sans-serif;
+}
+
+.font-advercase-bold {
+    font-family: "Advercase", sans-serif;
+    font-weight: 700;
+}
+
+.font-advercase-italic {
+    font-family: "Advercase", sans-serif;
+    font-style: italic;
+}
+
+.font-advercase-bold-italic {
+    font-family: "Advercase", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}

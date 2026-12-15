@@ -14,7 +14,8 @@ const AllowedUsernames = [
     "aladeen",
     "nuclearnadal",
     "cornerof4thonfremontstreet",
-    "olitheguy"
+    "olitheguy",
+
 ];
 
 let ChosenUsername = "CheekyBoy";

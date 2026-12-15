@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Joe Jagger's Personal Website</title>
+    <meta name="title" content="Joe Jagger's Personal Website">
+    <meta name="description" content="A Picturesque Score of Passing HTML">
+    <meta name="theme-color" content="red">
+    <meta name="darkreader-lock">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wsys.day/">
+    <meta property="og:title" content="Joe Jagger's Personal Website">
+    <meta property="og:description" content="A Picturesque Score of Passing HTML">
+    <meta property="og:image" content="/meta/meta.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://wsys.day/">
+    <meta name="twitter:title" content="Joe Jagger's Personal Website">
+    <meta name="twitter:description" content="A Picturesque Score of Passing HTML">
+    <meta name="twitter:image" content="/meta/meta.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="/static/styles.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --gradient-colour: #7e0404;
+        }
+
+        html {
+            min-height: 100%;
+            background-color: #080809;
+            background-image: radial-gradient(ellipse 100% 85% at 50% 120%,
+                    rgba(55, 55, 75, 0.28) 0%,
+                    rgba(35, 35, 50, 0.19) 30%,
+                    rgba(20, 20, 29, 0.10) 55%,
+                    rgba(8, 8, 9, 0) 100%);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        body {
+            position: relative;
+            isolation: isolate;
+            margin: 0;
+            min-height: 100vh;
+            background: transparent;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            z-index: -1;
+            pointer-events: none;
+            width: 100vw;
+            height: 75vh;
+            left: 50%;
+            bottom: -35vh;
+
+            background: radial-gradient(ellipse at center,
+                    color-mix(in srgb, var(--gradient-colour) 42%, transparent) 0%,
+                    color-mix(in srgb, var(--gradient-colour) 25%, transparent) 30%,
+                    color-mix(in srgb, var(--gradient-colour) 12%, transparent) 55%,
+                    transparent 75%);
+
+            filter: blur(45px);
+            transform-origin: center center;
+            animation: ambient-pulse 7s ease-in-out infinite;
+            will-change: transform, opacity;
+        }
+
+        * {
+            color: white;
+        }
+
+        .main-section {
+            position: relative;
+            z-index: 1;
+        }
+
+        .curtain-left,
+        .curtain-right {
+            position: fixed;
+            z-index: 999;
+            top: 0;
+            height: 100vh;
+            pointer-events: none;
+        }
+
+        @keyframes ambient-pulse {
+
+            0%,
+            100% {
+                transform: translate(-50%, 90%) scale(0.92);
+                opacity: 0.65;
+            }
+
+            50% {
+                transform: translate(-50%, 85%) scale(1.12);
+                opacity: 1;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            body::before {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container-fluid p-4 main-section">
+        <div class="text-center">
+            <h3 class="font-advercase">PORTFOLIO 001A</h3>
+            <h1 class="font-advercase-bold">Infrastructure & Administration</h1>
+        </div>
+    </main>
+
+    <span class="curtain-left" id="curtain-left" style="filter: brightness(.4)"></span>
+    <span class="curtain-right" id="curtain-right" style="filter: brightness(.4)"></span>
+</body>
+
+</html>

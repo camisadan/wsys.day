@@ -1,11 +1,11 @@
 // handles loading project cards
-// this is just projects.js but reappropriated for the certsys
+// this is just Portfolio.js but reappropriated for the certsys
 const DEBUG = false;
-async function LoadProjects() {
+async function LoadPortfolio() {
     const response = await fetch("/accos.json");
-    const projects = await response.json();
+    const Portfolio = await response.json();
 
-    return projects;
+    return Portfolio;
 }
 
 const container = document.getElementById("project-container");
@@ -74,10 +74,10 @@ function ClosePlaybill() {
     document.getElementById("playbill").classList.remove("show");
 }
 
-LoadProjects().then(projects => {
-    ProjectJSONs = projects;
+LoadPortfolio().then(Portfolio => {
+    ProjectJSONs = Portfolio;
 
-    for (const project of projects) {
+    for (const project of Portfolio) {
         if (project.debug && !DEBUG) {
             continue;
         }

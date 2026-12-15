@@ -17,7 +17,7 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 - `index.html` and the top-level content directories contain the site pages.
 - `static/` contains shared styles, scripts, fonts, and images.
-- `projects.json` and `accos.json` provide the project and accolade card data.
+- `Portfolio.json` and `accos.json` provide the project and accolade card data.
 - `netcommands/` contains the terminal-style interface and its Flash content.
 
 Flash playback loads Ruffle on demand from the official UNPKG CDN:
