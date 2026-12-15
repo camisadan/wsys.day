@@ -5,125 +5,252 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Joe Jagger's Personal Website</title>
-    <meta name="title" content="Joe Jagger's Personal Website">
-    <meta name="description" content="A Picturesque Score of Passing HTML">
-    <meta name="theme-color" content="red">
-    <meta name="darkreader-lock">
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://wsys.day/">
-    <meta property="og:title" content="Joe Jagger's Personal Website">
-    <meta property="og:description" content="A Picturesque Score of Passing HTML">
-    <meta property="og:image" content="/meta/meta.png">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://wsys.day/">
-    <meta name="twitter:title" content="Joe Jagger's Personal Website">
-    <meta name="twitter:description" content="A Picturesque Score of Passing HTML">
-    <meta name="twitter:image" content="/meta/meta.png">
+    <title>Joe Jagger: Portfolio 001A</title>
+    <meta name="description"
+        content="A collection of infrastructure, networking and systems administration projects by Joe Jagger.">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
     <link href="/static/styles.css" rel="stylesheet">
+    <link href="/static/css/portfolio.css" rel="stylesheet">
 
-    <style>
-        :root {
-            --gradient-colour: #7e0404;
-        }
-
-        html {
-            min-height: 100%;
-            background-color: #080809;
-            background-image: radial-gradient(ellipse 100% 85% at 50% 120%,
-                    rgba(55, 55, 75, 0.28) 0%,
-                    rgba(35, 35, 50, 0.19) 30%,
-                    rgba(20, 20, 29, 0.10) 55%,
-                    rgba(8, 8, 9, 0) 100%);
-            background-attachment: fixed;
-            background-repeat: no-repeat;
-        }
-
-        body {
-            position: relative;
-            isolation: isolate;
-            margin: 0;
-            min-height: 100vh;
-            background: transparent;
-        }
-
-        body::before {
-            content: "";
-            position: fixed;
-            z-index: -1;
-            pointer-events: none;
-            width: 100vw;
-            height: 75vh;
-            left: 50%;
-            bottom: -35vh;
-
-            background: radial-gradient(ellipse at center,
-                    color-mix(in srgb, var(--gradient-colour) 42%, transparent) 0%,
-                    color-mix(in srgb, var(--gradient-colour) 25%, transparent) 30%,
-                    color-mix(in srgb, var(--gradient-colour) 12%, transparent) 55%,
-                    transparent 75%);
-
-            filter: blur(45px);
-            transform-origin: center center;
-            animation: ambient-pulse 7s ease-in-out infinite;
-            will-change: transform, opacity;
-        }
-
-        * {
-            color: white;
-        }
-
-        .main-section {
-            position: relative;
-            z-index: 1;
-        }
-
-        .curtain-left,
-        .curtain-right {
-            position: fixed;
-            z-index: 999;
-            top: 0;
-            height: 100vh;
-            pointer-events: none;
-        }
-
-        @keyframes ambient-pulse {
-
-            0%,
-            100% {
-                transform: translate(-50%, 90%) scale(0.92);
-                opacity: 0.65;
-            }
-
-            50% {
-                transform: translate(-50%, 85%) scale(1.12);
-                opacity: 1;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            body::before {
-                animation: none;
-            }
-        }
-    </style>
+    <meta name="darkreader-lock">
 </head>
 
 <body>
-    <main class="container-fluid p-4 main-section">
-        <div class="text-center">
-            <h3 class="font-advercase">PORTFOLIO 001A</h3>
-            <h1 class="font-advercase-bold">Infrastructure & Administration</h1>
+
+    <main class="container portfolio py-4 py-md-5 pb-5">
+
+        <header class="identity text-center mx-auto mb-5 px-4 py-2">
+            <h1 class="display-5 fw-normal mb-0 font-patd">JOE JAGGER</h1>
+            <a href="/portfolio/" class="text-decoration-none text-white fw-bold">Return to Main Site</a>
+        </header>
+
+        <section class="text-center mb-5">
+            <p class="reference text-secondary mb-2">PORTFOLIO 001A</p>
+
+            <h2 class="display-6 fw-bold mb-2">
+                Infrastructure & Administration
+            </h2>
+
+            <p class="text-secondary mx-auto intro">
+                A relatively small overview of my work in infrastructure, sysadmin,
+                networking, virtualisation and server operations.
+            </p>
+        </section>
+
+        <div class="portfolio-sections">
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/static/portfolio/001a/proxmox.png" alt="proxmox ui" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="portfolio-copy">
+                        <p class="section-label">01 / Homelabbing</p>
+                        <h3>Homelabbing</h3>
+
+                        <p>
+                            I have a fair amount of hands-on experience with server infrastructure,
+                            most of which I owe to homelabbing. It's given me the opportunity to
+                            work with systems that I'd otherwise have very little access to.
+                        </p>
+
+                        <p>
+                            Running Proxmox VE, I've learned how to provision, manage and
+                            troubleshoot virtual machines and LXCs, alongside maintaining
+                            Linux and other Unix-like systems.
+                        </p>
+
+                        <p>
+                            Security is also something I try to take seriously. I work towards
+                            CIS Controls v8.1, with an emphasis on access control, network
+                            segmentation, system hardening and keeping the infrastructure
+                            reasonably well documented.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6 order-md-2">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/static/portfolio/001a/meshcentral.jpg" alt="meshcentral ui" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6 order-md-1">
+                    <div class="portfolio-copy text-md-end">
+                        <p class="section-label">02 / D&M</p>
+                        <h3>Domains & Management</h3>
+
+                        <p>
+                            During my work experience, I was lucky enough to get hands-on
+                            experience with an enterprise deployment of Microsoft Entra ID
+                            and Intune.
+                        </p>
+
+                        <p>
+                            Alongside this, I also run my own deployments of Authentik
+                            and Active Directory, experimenting with identity management,
+                            authentication and domain administration.
+                        </p>
+
+                        <p>
+                            I've also worked with Intel AMT provisioning through
+                            MeshCentral, allowing me to remotely manage and provision
+                            my vPro devices. I'm a bit of a sucker for enterprise
+                            laptop joblots, so this has proven rather useful.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/static/portfolio/001a/netbird.png" alt="Linux server administration terminal"
+                            loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="portfolio-copy">
+                        <p class="section-label">03 / Remote Access</p>
+                        <h3>Remote Access</h3>
+
+                        <p>
+                            I've had experience with a few different remote access
+                            solutions, ranging from Tailscale and NetBird to the
+                            occasional LogMeIn Hamachi deployment.
+                        </p>
+
+                        <p>
+                            I use these to connect services and devices across
+                            different networks without having to expose everything
+                            directly to the internet.
+                        </p>
+
+                        <p>
+                            This also involves managing access permissions,
+                            troubleshooting connectivity and making sure that
+                            remote administration remains reasonably secure.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6 order-md-2">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/static/portfolio/001a/dockhand.png"
+                            alt="Self-hosted applications and server services" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6 order-md-1">
+                    <div class="portfolio-copy text-md-end">
+                        <p class="section-label">04 / Deployment</p>
+                        <h3>Service Deployment</h3>
+
+                        <p>
+                            I operate a collection of self-hosted applications and
+                            services, most of which are deployed through Docker
+                            or Podman.
+                        </p>
+
+                        <p>
+                            I've worked with reverse proxies, DNS, TLS certificates
+                            and authentication providers to integrate individual
+                            services into a reasonably cohesive environment.
+                        </p>
+
+                        <p>
+                            Some of the services I run include Caddy, Authentik,
+                            Navidrome and various management and development tools.
+                            A lot of the work is less about getting something running
+                            and more about making sure everything works together.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row justify-content-end">
+                <div class="col-md-9">
+                    <div class="portfolio-copy text-md-end">
+                        <p class="section-label">05 / Overview</p>
+                        <h3>Infrastructure as a Whole</h3>
+
+                        <p>
+                            My infrastructure projects generally involve more than
+                            simply deploying individual services. There's a fair
+                            amount of networking, integration, troubleshooting
+                            and maintenance involved in keeping everything running.
+                        </p>
+
+                        <p>
+                            I try to approach things with the wider environment
+                            in mind, considering dependencies, availability,
+                            security and how systems interact with one another.
+                        </p>
+
+                        <p>
+                            This portfolio documents some of the systems,
+                            configurations and practical work involved in
+                            building and maintaining that environment.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
         </div>
+
+        <section class="border-top border-secondary border-opacity-25 mt-5 pt-4">
+            <h3 class="h5 text-center mb-3">Technologies & Platforms</h3>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                <span class="technology">Proxmox VE</span>
+                <span class="technology">Linux / Unix</span>
+                <span class="technology">Docker</span>
+                <span class="technology">Podman</span>
+                <span class="technology">Caddy</span>
+                <span class="technology">Cloudflare</span>
+                <span class="technology">Authentik</span>
+                <span class="technology">Active Directory</span>
+                <span class="technology">Microsoft Entra ID</span>
+                <span class="technology">Microsoft Intune</span>
+                <span class="technology">MeshCentral</span>
+                <span class="technology">NetBird</span>
+                <span class="technology">Tailscale</span>
+                <span class="technology">MongoDB</span>
+                <span class="technology">DNS</span>
+                <span class="technology">Hyper-V</span>
+                <span class="technology">ZFS</span>
+                <span class="technology">Keepalived</span>
+            </div>
+        </section>
+
+        <footer class="border-top border-secondary border-opacity-25 mt-5 pt-3 text-center small text-secondary">
+            <p class="mb-1">
+                <a href="/">Joe Jagger</a>
+                &nbsp; / &nbsp;
+                <a href="/portfolio">Portfolio</a>
+                &nbsp; / &nbsp;
+                001A
+            </p>
+
+            <p class="mb-0">Infrastructure & Administration</p>
+        </footer>
+
     </main>
 
-    <span class="curtain-left" id="curtain-left" style="filter: brightness(.4)"></span>
-    <span class="curtain-right" id="curtain-right" style="filter: brightness(.4)"></span>
+    <span class="curtain-left" id="curtain-left"></span>
+    <span class="curtain-right" id="curtain-right"></span>
+
 </body>
+<script src="/static/main.js"></script>
 
 </html>

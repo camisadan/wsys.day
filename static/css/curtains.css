@@ -120,3 +120,20 @@
 .curtain-right.close::before {
     animation: curtain-right-close 1s ease-in-out forwards;
 }
+
+/* Synchronise content fade with curtain opening */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+a,
+svg,
+img,
+li,
+ul,
+.btn {
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+}

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Joe Jagger: Portfolio 002B</title>
+    <meta name="description"
+        content="A collection of web design, front-end development and web application projects by Joe Jagger.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="/static/styles.css" rel="stylesheet">
+    <link href="/static/css/portfolio.css" rel="stylesheet">
+
+    <meta name="darkreader-lock">
+</head>
+
+<body>
+
+    <main class="container portfolio py-4 py-md-5 pb-5">
+
+        <header class="identity text-center mx-auto mb-5 px-4 py-2">
+            <h1 class="display-5 fw-normal mb-0 font-patd">JOE JAGGER</h1>
+            <a href="/portfolio/" class="text-decoration-none text-white fw-bold">Return to Main Site</a>
+        </header>
+
+        <section class="text-center mb-5">
+            <p class="reference text-secondary mb-2">PORTFOLIO 002B</p>
+
+            <h2 class="display-6 fw-bold mb-2">
+                Web Design & Front-End Development
+            </h2>
+
+            <p class="text-secondary mx-auto intro">
+                A small collection of websites, interfaces and other web projects.
+                Mostly HTML, CSS and JavaScript, with the occasional bit of Python behind it.
+            </p>
+        </section>
+
+        <div class="portfolio-sections">
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/meta/meta.png" alt="wsys.day personal website" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="portfolio-copy">
+                        <p class="section-label">01 / Personal Site</p>
+                        <h3>wsys.day</h3>
+
+                        <p>
+                            This is probably the most complete example of my web work.
+                            I've been through a few iterations of my personal site over the years,
+                            starting with a fairly simple GitHub Pages site and eventually ending up here.
+                        </p>
+
+                        <p>
+                            The current version is built primarily with plain HTML, CSS and JavaScript,
+                            with Bootstrap 5.3 doing a lot of the heavy lifting for layout and common
+                            components. I've written the site styling myself and use shared stylesheets,
+                            reusable page structures and previously, JSON-backed content for things like projects
+                            and accolades.
+                        </p>
+
+                        <p>
+                            There's also a small production build which minifies the site assets and
+                            converts eligible images to WebP when it actually saves space. GitHub Actions
+                            then handles deployment to Pages for testing. It keeps the source fairly simple without
+                            having to serve a full application just to display my personal website.
+                        </p>
+
+                        <p class="mb-0">
+                            <a class="btn btn-sm btn-outline-secondary me-1" href="https://wsys.day/" target="_blank"
+                                rel="noopener noreferrer">Visit Site (oh wait, you're here!)</a>
+                            <a class="btn btn-sm btn-outline-secondary" href="https://github.com/camisadan/wsys.day"
+                                target="_blank" rel="noopener noreferrer">View Source</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6 order-md-2">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/static/portfolio/001b/asw.png" alt="Artemis Softworks branding" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6 order-md-1">
+                    <div class="portfolio-copy text-md-end">
+                        <p class="section-label">02 / Designing</p>
+                        <h3>Artemis Softworks</h3>
+
+                        <p>
+                            Artemis Softworks is a small development group I worked on a while ago.
+                            The website is one of the more complete examples of putting together a
+                            consistent front-end for something larger than a single landing page.
+                        </p>
+
+                        <p>
+                            The site includes a main showcase, login screen and dashboard, with a
+                            shared Bootstrap-based theme and styling across the different pages.
+                        </p>
+
+                        <p>
+                            The Pages version uses a mock backend for the login and dashboard, rather
+                            than connecting to the original live services. It's mainly there to show
+                            the interface and let people try the layout without needing an account.
+                        </p>
+
+                        <p class="mb-0">
+                            <a class="btn btn-sm btn-outline-secondary me-1"
+                                href="https://camisadan.github.io/Artemis-Softworks-Website/" target="_blank"
+                                rel="noopener noreferrer">View Deployed Site (Slow!)</a>
+                            <a class="btn btn-sm btn-outline-secondary"
+                                href="https://github.com/camisadan/Artemis-Softworks-Website" target="_blank"
+                                rel="noopener noreferrer">View Source</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <figure class="portfolio-image mb-0">
+                        <img src="https://raw.githubusercontent.com/camisadan/JaggerCSS/main/static/img/screencap.png"
+                            alt="JaggerCSS example page" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="portfolio-copy">
+                        <p class="section-label">03 / CSS & Styling</p>
+                        <h3>JaggerCSS</h3>
+
+                        <p>
+                            JaggerCSS is a little CSS library I put together primarily for personal use.
+                            I wanted a set of reusable classes for the sort of layouts and styling I tend
+                            to make, without having to rewrite the same small collection of rules each time.
+                        </p>
+
+                        <p>
+                            It has utility classes for spacing, sizing, alignment, typography, backgrounds
+                            and a few effects, alongside some basic layout rules. The stylesheet is fairly
+                            small and uses Figtree and Noto Serif for its typography.
+                        </p>
+
+                        <p>
+                            I was also going for a slightly older web feel with the example page, including
+                            a 1024px content width and fairly simple components. It's not intended to be
+                            a replacement for something like Bootstrap; it's just a small library that
+                            suits the way I like to build pages.
+                        </p>
+
+                        <p class="mb-0">
+                            <a class="btn btn-sm btn-outline-secondary me-1"
+                                href="https://j-jagger.github.io/JaggerCSS/" target="_blank"
+                                rel="noopener noreferrer">View Example</a>
+                            <a class="btn btn-sm btn-outline-secondary" href="https://github.com/camisadan/JaggerCSS"
+                                target="_blank" rel="noopener noreferrer">View Source</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6 order-md-2">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/static/projects/govee.webp" alt="GoveeOverHTTP web dashboard" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6 order-md-1">
+                    <div class="portfolio-copy text-md-end">
+                        <p class="section-label">04 / Web Applications</p>
+                        <h3>GoveeOverHTTP</h3>
+
+                        <p>
+                            GoveeOverHTTP started as a way to get a usable interface for my Govee BLE
+                            lights without having to rely on the manufacturer's mobile app. The project
+                            has since grown into a small web dashboard backed by a Python service.
+                        </p>
+
+                        <p>
+                            The interface gives me controls for power and brightness, alongside a proper
+                            colour picker with a hue wheel, saturation/brightness area, hexadecimal input
+                            and RGB readout. There's also a device selector and a command output panel so
+                            it's reasonably clear what the backend is doing.
+                        </p>
+
+                        <p>
+                            The front-end uses HTML, CSS and JavaScript with Bootstrap for the layout.
+                            It sends requests to the API asynchronously, with debouncing on controls that
+                            would otherwise fire a request on every tiny movement. It's a useful example
+                            of an interface where the controls need to do something, rather than just look nice.
+                        </p>
+
+                        <p class="mb-0">
+                            <a class="btn btn-sm btn-outline-secondary"
+                                href="https://github.com/camisadan/GoveeOverHTTP" target="_blank"
+                                rel="noopener noreferrer">View Project on GitHub</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <figure class="portfolio-image mb-0">
+                        <img src="/static/projects/html.jpg" alt="HTML Skeleton Generator" loading="lazy">
+                    </figure>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="portfolio-copy">
+                        <p class="section-label">05 / Small Tools</p>
+                        <h3>HTML Skeleton Generator</h3>
+
+                        <p>
+                            One of my earlier web projects, and actually my first JavaScript app.
+                            It's a fairly simple page which lets you specify a few common document
+                            settings and generates an HTML starting point from them.
+                        </p>
+
+                        <p>
+                            You can set the page title, language, character set and the paths to your
+                            stylesheet and JavaScript files. It then builds the markup, displays it as
+                            a preview and gives you the option to copy it out.
+                        </p>
+
+                        <p>
+                            It's not particularly advanced, but it was a useful way to get comfortable
+                            with reading form values, handling submit events and generating content
+                            dynamically with JavaScript.
+                        </p>
+
+                        <p class="mb-0">
+                            <a class="btn btn-sm btn-outline-secondary"
+                                href="https://github.com/camisadan/html-skeleton-generator" target="_blank"
+                                rel="noopener noreferrer">View Project on GitHub</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="row justify-content-end">
+                <div class="col-md-9">
+                    <div class="portfolio-copy text-md-end">
+                        <p class="section-label">06 / Overview</p>
+                        <h3>Design & Implementation</h3>
+
+                        <p>
+                            My web projects have changed quite a bit over time, but I generally prefer
+                            building things around what they're actually meant to do. Sometimes that's
+                            a fairly ordinary content site; other times it's a dashboard with controls
+                            and an API behind it.
+                        </p>
+
+                        <p>
+                            I enjoy working across the whole front-end: structuring pages, sorting out
+                            responsive layouts, writing the CSS, adding the JavaScript and making sure
+                            the finished thing behaves properly. I also tend to keep the underlying
+                            setup fairly lightweight where a static site will do the job.
+                        </p>
+
+                        <p>
+                            This page is a collection of some of those projects, from older experiments
+                            through to the sites and interfaces I'm still maintaining and improving.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <section class="border-top border-secondary border-opacity-25 mt-5 pt-4">
+            <h3 class="h5 text-center mb-3">Technologies & Tools</h3>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                <span class="technology">HTML5</span>
+                <span class="technology">CSS3</span>
+                <span class="technology">JavaScript</span>
+                <span class="technology">Bootstrap 5.3</span>
+                <span class="technology">Python</span>
+                <span class="technology">Quart</span>
+                <span class="technology">Jinja2</span>
+                <span class="technology">CSS Variables</span>
+                <span class="technology">Responsive Layouts</span>
+                <span class="technology">Accessibility</span>
+                <span class="technology">JSON</span>
+                <span class="technology">Node.js</span>
+                <span class="technology">GitHub Pages</span>
+                <span class="technology">GitHub Actions</span>
+            </div>
+        </section>
+
+        <footer class="border-top border-secondary border-opacity-25 mt-5 pt-3 text-center small text-secondary">
+            <p class="mb-1">
+                <a href="/">Joe Jagger</a>
+                &nbsp; / &nbsp;
+                <a href="/portfolio">Portfolio</a>
+                &nbsp; / &nbsp;
+                002B
+            </p>
+
+            <p class="mb-0">Web Design & Front-End Development</p>
+        </footer>
+
+    </main>
+
+    <span class="curtain-left" id="curtain-left"></span>
+    <span class="curtain-right" id="curtain-right"></span>
+
+</body>
+<script src="/static/main.js"></script>
+
+</html>
