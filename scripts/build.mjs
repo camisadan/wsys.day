@@ -159,7 +159,7 @@ function rewriteImageReferences(content, replacements) {
     let result = content;
 
     for (const [originalName, outputName] of replacements) {
-        const escaped = originalName.replace(/[\\^$.*+?()[\]{}|]/g, "\\$&");
+                const escaped = originalName.replaceAll(".", "\\.");
         result = result.replace(new RegExp(escaped, "gi"), outputName);
     }
 
