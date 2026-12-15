@@ -172,20 +172,27 @@ async function processTextFile(file, replacements) {
 
     switch (extension(file.relative)) {
         case ".html":
-            content = await minifyHTML(content, {
-                collapseWhitespace: true,
-                conservativeCollapse: true,
-                removeComments: true,
-                removeRedundantAttributes: true,
-                removeScriptTypeAttributes: true,
-                removeStyleLinkTypeAttributes: true,
-                collapseBooleanAttributes: true,
-                useShortDoctype: true,
-                sortAttributes: true,
-                sortClassName: true,
-                minifyCSS: true,
-                minifyJS: true
-            });
+            // Repair a stray legacy attribute in older navigation pages.
+            content = content.replace(/(target="_blank")\s+vitae"/g, "$1");
+
+            try {
+                content = await minifyHTML(content, {
+                    collapseWhitespace: true,
+                    conservativeCollapse: true,
+                    removeComments: true,
+                    removeRedundantAttributes: true,
+                    removeScriptTypeAttributes: true,
+                    removeStyleLinkTypeAttributes: true,
+                    collapseBooleanAttributes: true,
+                    useShortDoctype: true,
+                    sortAttributes: true,
+                    sortClassName: true,
+                    minifyCSS: true,
+                    minifyJS: true
+                });
+            } catch (error) {
+                console.warn("Skipping HTML minification for " + file.relative + ": " + error.message);
+            }
             break;
 
         case ".css":
